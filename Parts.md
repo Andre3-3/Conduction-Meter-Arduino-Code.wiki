@@ -7,3 +7,7 @@ The first thing to do is for you to get the parts to build your conduction meter
 * [Prototype Board](https://m.aliexpress.com/item/32546265487.html?spm=a2g0n.shopcart-amp.item.32546265487&) This is what we will solder everything to to make it small and compact it will need to be cut down to size later in the project.
 
  ###  Things You Probably Already Have
+
+* 9 Volt Battery
+***
+ 
