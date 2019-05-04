@@ -9,5 +9,5 @@ Your going to need to 3D print a case to put all the components to do this you w
 * Now just slice these files you can print one at a time or both at once.
 ![Download Pic](https://github.com/Andre3-3/Conduction-Meter-Arduino-Code/blob/master/Photos/3D%20Print%20Slice.png)
 * Send these to your printer and let the magic happen!
-[3D Printing](https://github.com/Andre3-3/Conduction-Meter-Arduino-Code/blob/master/Photos/3D%20Printing.jpg)
+![3D Printing](https://github.com/Andre3-3/Conduction-Meter-Arduino-Code/blob/master/Photos/3D%20Printing.jpg)
 
