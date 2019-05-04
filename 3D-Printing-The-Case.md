@@ -7,4 +7,5 @@ Your going to need to 3D print a case to put all the components to do this you w
 * Inside you will find a folder called `3D Printing Files` open this.
 * Now you should see two files open these in your 3D printing program of choice i'm using [Repetier-Host](https://www.repetier.com/)
 * Now just slice and print these it should look something like this. 
+![Download Pic](https://github.com/Andre3-3/Conduction-Meter-Arduino-Code/blob/master/Photos/3D%20Print%20Slice.png)
 
