@@ -15,4 +15,5 @@ These are some skills you're going to need
 * **Patience**
 * **Ability To Use A Soldering Iron**
 * **Ability To Follow Instructions**
+* **Basic Electronic Knowledge**
 
