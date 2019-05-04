@@ -3,4 +3,6 @@ Your going to need to 3D print a case to put all the components to do this you w
 * First off download the Zip file this contains all the files.
 ![Download Pic](https://github.com/Andre3-3/Conduction-Meter-Arduino-Code/blob/master/Photos/Download%20Pic.png)
 * Next unzip the file and save them somewhere convenient. You probably already know how to do this if not you can google this.
+* Click on the folder you saved and open it 
+* Inside you will find a folder called `3D Printing Files` open this.
 
