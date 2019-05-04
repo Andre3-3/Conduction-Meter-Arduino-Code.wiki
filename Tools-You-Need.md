@@ -6,4 +6,13 @@ Your going to need some basic tools and skills to build your conduction meter th
 * **Knife**
 * **Screwdriver**
 * **Soldering Iron**
-*
+* **Solder For Soldering Iron**
+
+### Skills
+
+These are some skills you're going to need
+
+* **Patience**
+* **Ability To Use A Soldering Iron**
+* **Ability To Follow Instructions**
+
