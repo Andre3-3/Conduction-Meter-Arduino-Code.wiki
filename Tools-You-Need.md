@@ -17,3 +17,6 @@ These are some skills you're going to need
 * **Ability To Follow Instructions**
 * **Basic Electronic Knowledge**
 
+
+If you got all of those you should check what [[Parts You Need]]
+
