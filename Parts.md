@@ -8,6 +8,6 @@ The first thing to do is for you to get the parts to build your conduction meter
 
  ###  Things You Probably Already Have
 
-* ``9 Volt Battery
+* `9 Volt Battery`
 
  
