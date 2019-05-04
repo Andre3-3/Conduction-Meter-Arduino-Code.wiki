@@ -16,8 +16,10 @@ The first thing to do is for you to get the parts to build your conduction meter
 
 You probably already have these parts so no links are provided.
 
-* **9 Volt Battery** Self explanatory used to power the device
+* **9 Volt Battery** Self explanatory used to power the device.
 
-* **Wood Nails** These are used for the electrodes you need 2 of these
+* **Wood Nails** These are used for the electrodes you need 2 of these.
+
+* **Wire** I recommend the wire from cat5 cable because it is colored and relatively easy to get hold of but any single core wire will work.
 
  
