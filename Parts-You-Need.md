@@ -22,4 +22,7 @@ You probably already have these parts so no links are provided.
 
 * **Wire** I recommend the wire from cat5 cable because it is colored and relatively easy to get hold of but any single core wire will work.
 
+
+Cool it looks like you got everything you can move on to [[3D Printing The Case]]
+
  
