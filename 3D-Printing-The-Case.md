@@ -5,4 +5,6 @@ Your going to need to 3D print a case to put all the components to do this you w
 * Next unzip the file and save them somewhere convenient. You probably already know how to do this if not you can google this.
 * Click on the folder you saved and open it 
 * Inside you will find a folder called `3D Printing Files` open this.
+* Now you should see two files open these in your 3D printing program of choice i'm using [Repetier-Host](https://www.repetier.com/)
+* Now just slice and print these it should look something like this. 
 
